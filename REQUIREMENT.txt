@@ -1,0 +1,4 @@
+LANGOUAGE-python
+Framework-Flask
+Modules-Flask, request,render_template,url_for,flash,redirect
+Frontend-Html,css

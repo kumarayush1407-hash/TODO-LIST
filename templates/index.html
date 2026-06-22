@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Todo List</title>
+</head>
+<body>
+    <h1> My Todo List </h1>
+<form method="POST">
+    <input type="text" name="task" placeholder="Enter a task">
+    <button type="submit"> Add Task </button>
+</form>
+{% for task in tasks %}
+ <p>{{task}}
+    <a href="{{url_for('delete',index=loop.index0) }}">Delete</a>
+ </p>
+ {% endfor %}
+</body>
+</html>
+
+
+
